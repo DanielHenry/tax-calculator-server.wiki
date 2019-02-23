@@ -1,7 +1,7 @@
 ![](https://github.com/DanielHenry/tax-calculator-server/blob/develop/doc/database.png)
 
 ## List of Tables (Use MySQL)
-### taxes
+### 1. taxes
 #### Properties
 | Column Name | Data Type | Not Null  | Auto Increment | Key | Default       | Extra | Comment |
 | ----------- | --------- | --------- | -------------- | --- | ------------- | ----- | ------- |
