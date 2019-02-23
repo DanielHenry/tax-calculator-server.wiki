@@ -1,7 +1,9 @@
 ## POST {url}/taxes
 
 #### Request Header
+```
 Content-Type: application/json
+```
 
 #### Request Parameter (in JSON)
 | Parameter | Type          | Required           | Description     |
@@ -18,8 +20,10 @@ Content-Type: application/json
 ### Example
 
 #### Request Header
+```
 Content-Type: application/json
- 
+```
+
 #### Request Body
 ```json
 {
