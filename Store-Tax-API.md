@@ -13,9 +13,9 @@ Content-Type: application/json
 | price     | integer (between 1 and 10000000 inclusive) | :heavy_check_mark: | Price |
 
 #### Response Attribute (in JSON)
-| Attribute     | Type          | Nullable | Description                  |
+| Attribute     | Type          | Not Null | Description                  |
 | ------------- | ------------- | -------- | ---------------------------- |
-| msg  | string (max 254 characters) | :x: | Result message<br>Example: Success create a tax! |
+| msg  | string (max 254 characters) | :heavy_check_mark: | Result message<br>Example: Success create a tax! |
 
 ### Example
 
