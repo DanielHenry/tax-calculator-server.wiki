@@ -18,7 +18,7 @@ Content-Type: application/json
 | name | string (max 254 characters) | :heavy_check_mark: | Name of tax |
 | taxCode | integer (between 1 and 3 inclusive) | :heavy_check_mark: | Tax's code<br>1 = food<br>2 = tobacco<br>3 = entertainment |
 | type | string (max 254 characters) | :heavy_check_mark: | Available values:<br>- Food & Beverage<br>- Tobacco<br>- Entertainment |
-| refundable | boolean (true or false) | :heavy_check_mark: | whether the tax is refundable or not.<br>true = refundable<br>false = not refundable |
+| refundable | boolean (true or false) | :heavy_check_mark: | whether the tax is refundable or not.<br>**true** = refundable<br>**false** = not refundable |
 | price | integer (between 1 and 10000000 inclusive) | :heavy_check_mark: | Price |
 | tax | double      | :heavy_check_mark: | Tax amount |
 | amount | double    | :heavy_check_mark: | Result of (price + tax) in double |
