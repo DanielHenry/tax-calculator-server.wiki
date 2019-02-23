@@ -1,4 +1,4 @@
-List of API [RESTful]:
+List of API [[RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer)]:
 
 | Name | Method          | URI           | Description     |
 | --------- | ------------- | ------------------ | --------------- |
