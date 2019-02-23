@@ -5,7 +5,7 @@
 | Column Name | Data Type | Not Null  | Auto Increment | Key | Default       | Extra | Comment |
 | ----------- | --------- | --------- | -------------- | --- | ------------- | ----- | ------- |
 | id          | UUID      | :heavy_check_mark: | :x: | PRIMARY KEY |         |   | id for taxes table      |
-| name        | VARCHAR(255) | :x:    | :x:          |             |         |   | Tax's name              |
+| name        | VARCHAR(255) | :heavy_check_mark: | :x: |          |         |   | Tax's name              |
 | tax_code    | INT(1) | :heavy_check_mark: | :x:    |             | 1       |   | Tax's code (1, 2, or 3) |
 | price       | INT(11) | :heavy_check_mark: | :x:   |             | 0       |   | price                   |
 | created_at  | TIMESTAMP | :heavy_check_mark: | :x: |   | CURRENT_TIMESTAMP |   | timestamp when row created at |
