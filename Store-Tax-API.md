@@ -1,4 +1,4 @@
-## POST {url}/taxes
+## POST {url}/api/taxes
 
 #### Request Header
 ```
