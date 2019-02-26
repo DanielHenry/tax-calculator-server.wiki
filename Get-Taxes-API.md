@@ -1,9 +1,4 @@
-## GET {url}/taxes
-
-#### Request Header
-```
-Content-Type: application/json
-```
+## GET {url}/api/taxes
 
 #### Response Attribute (in JSON)
 | Attribute     | Type          | Not Null | Description                  |
@@ -24,11 +19,6 @@ Content-Type: application/json
 | amount | double    | :heavy_check_mark: | Result of (price + tax) in double |
 
 ### Example 1 (Sample Case)
-
-#### Request Header
-```
-Content-Type: application/json
-```
 
 #### Response Body
 ```json
@@ -69,11 +59,6 @@ Content-Type: application/json
 ```
 
 ### Example 2 (Empty Taxes)
-
-#### Request Header
-```
-Content-Type: application/json
-```
 
 #### Response Body
 ```json
