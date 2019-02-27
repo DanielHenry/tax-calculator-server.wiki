@@ -1,4 +1,4 @@
-![](https://github.com/DanielHenry/tax-calculator-server/blob/develop/doc/database.png)
+![](https://github.com/DanielHenry/tax-calculator-server/blob/master/doc/database.png)
 
 ## List of Tables (Use MySQL)
 ### 1. taxes
