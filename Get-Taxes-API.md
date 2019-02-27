@@ -24,8 +24,8 @@
 ```json
 {
     "priceSubtotal": 2150,
-    "taxSubtotal": 130.50,
-    "grandTotal": 2280.50,
+    "taxSubtotal": 130.5,
+    "grandTotal": 2280.5,
     "taxes": [
         {
             "name": "Lucky Stretch",
@@ -33,8 +33,8 @@
             "type": "Tobacco",
             "refundable": false,
             "price": 1000,
-            "tax": 30.00,
-            "amount": 1030.00
+            "tax": 30,
+            "amount": 1030
         },
         {
             "name": "Big Mac",
@@ -42,8 +42,8 @@
             "type": "Food & Beverage",
             "refundable": true,
             "price": 1000,
-            "tax": 100.00,
-            "amount": 1100.00
+            "tax": 100,
+            "amount": 1100
         },
         {
             "name": "Movie",
@@ -51,8 +51,8 @@
             "type": "Entertainment",
             "refundable": false,
             "price": 150,
-            "tax": 0.50,
-            "amount": 150.50
+            "tax": 0.5,
+            "amount": 150.5
         }
     ]
 }
@@ -64,8 +64,8 @@
 ```json
 {
     "priceSubtotal": 0,
-    "taxSubtotal": 0.00,
-    "grandTotal": 0.00,
+    "taxSubtotal": 0,
+    "grandTotal": 0,
     "taxes": []
 }
 ```
